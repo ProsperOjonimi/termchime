@@ -1,0 +1,47 @@
+# Environments
+.venv/
+venv/
+env/
+
+# Secrets and local env
+.env
+.env.*
+!.env.example
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Tool caches
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Model caches and downloaded assets
+models/
+*.onnx
+*.bin
+*.gguf
+
+# Logs and audio (privacy: no raw audio or transcripts retained)
+logs/
+*.log
+audio/
+*.wav
+*.mp3
+
+# Private planning notes (kept local per M0-1)
+planning/
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
